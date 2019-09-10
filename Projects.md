@@ -1,1 +1,1 @@
-Here we describe the selected projects
+Here we describe the selected projects.
